@@ -178,7 +178,7 @@ A organização das entregas foi feita através do **Trello**, com colunas separ
 | 07/04 a 24/04 | Planejamento, definição de tecnologias e AV1 |
 | Maio | Banco de dados e estrutura Back-End |
 | Junho | API completa, autenticação, front-end e testes |
-| 03/07 | Apresentação final (AV2) |
+| 30/06 | Apresentação final (AV2) |
 
 ## 📄 Licença
 
