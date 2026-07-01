@@ -6,7 +6,7 @@ A aplicação é uma API REST para controle de estoque e vendas de uma pequena e
 ## 📌 Status do Projeto
 
 - ✅ **AV1 (Entrega Parcial)** — 24/04/2026: planejamento, banco de dados e estrutura inicial da API
-- 🔜 **AV2 (Entrega Final)** — 03/07/2026: API completa, autenticação, testes e front-end simples
+- 🔜 **AV2 (Entrega Final)** — 30/06/2026: API completa, autenticação, testes e front-end simples
 
 ## 🎯 Objetivo
 
